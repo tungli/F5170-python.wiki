@@ -53,11 +53,11 @@ The easiest way to install Python packages and keep them up-to-date is with a Py
 You should already have pip installed from the Python installation. Otherwise you will have to download it, install adn probably add to PATH as well.
 
 After installing pip you can open the command prompt and do:
-```
+    ```
     Microsoft Windows [Version 6.2.9200]
     (c) 2012 Microsoft Corporation. All rights reserved.
     
-    pip install numpy scipy matplotlib jupyter
-```
+    C:\Users\Username>pip install numpy scipy matplotlib jupyter
+    ```
 to install the basic packages (NumPy, SciPy,...)
 
