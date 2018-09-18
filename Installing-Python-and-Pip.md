@@ -47,7 +47,17 @@ _In Windows XP, right click on `My Computer->Properties` to open `System Propert
     >>>
     ```
 
-# Pip install
-The easiest way to install Python packages and keep them up-to-date is with a Python-based package manager called [Pip](http://en.wikipedia.org/wiki/Pip_(package_manager))
+# pip install
+The easiest way to install Python packages and keep them up-to-date is with a Python-based package manager called [pip](http://en.wikipedia.org/wiki/Pip_(package_manager))
 
-You should already have Pip installed from the Python installation. Otherwise you will have to download it, install adn probably add to PATH as well.
+You should already have pip installed from the Python installation. Otherwise you will have to download it, install adn probably add to PATH as well.
+
+After installing pip you can open the command prompt and do:
+```
+    Microsoft Windows [Version 6.2.9200]
+    (c) 2012 Microsoft Corporation. All rights reserved.
+    
+    pip install numpy scipy matplotlib jupyter
+```
+to install the basic packages (NumPy, SciPy,...)
+
