@@ -57,7 +57,7 @@ After installing pip you can open the command prompt and do:
 Microsoft Windows [Version 6.2.9200]
 (c) 2012 Microsoft Corporation. All rights reserved.
 
-C:\Users\Username>pip install numpy scipy matplotlib
+C:\Users\Username>pip install numpy scipy matplotlib jupyter
 ```
-to install the basic packages (NumPy, SciPy, Matplotlib)
+to install the basic packages (NumPy, SciPy, Matplotlib -- for plots, Jupyter -- for notebooks)
 
